@@ -1,0 +1,12 @@
+[package]
+name = "jiff_friendly"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "jiff_friendly"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "0.25.0"
+jiff = "0.2"
